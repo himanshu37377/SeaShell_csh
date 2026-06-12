@@ -1,0 +1,16 @@
+# Build artifacts
+csh
+src/*.o
+src/*.d
+
+# Test files
+test_all.sh
+run_tests.exp
+tests/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
