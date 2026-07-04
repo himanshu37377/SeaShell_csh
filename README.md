@@ -260,6 +260,7 @@ After all `fork()`s, the parent closes **every** pipe fd. Each child closes all 
 ## 👤 Author
 
 **himanshu37377** — [github.com/himanshu37377](https://github.com/himanshu37377)
+**krish-2325** - [github.com/krish-2325](https://github.com/krish-2325)
 
 ---
 
